@@ -1,0 +1,27 @@
+{
+  "name": "whatsapp-slang-translator",
+  "version": "1.0.0",
+  "description": "WhatsApp voice-note slang translator bot using Whisper STT + OpenAI LLM",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "openai": "^4.77.0"
+  },
+  "keywords": [
+    "whatsapp",
+    "voice-note",
+    "slang",
+    "translator",
+    "whisper",
+    "openai"
+  ],
+  "author": "XyloKing",
+  "license": "MIT"
+}
